@@ -29,9 +29,8 @@ def login():
     else:
         messagebox.showinfo(
             "Success",
-            "Login information submitted successfully!"
+            "Login Information Submitted successfully!"
         )
-
 
 # Create main window
 root = tk.Tk()
@@ -42,10 +41,10 @@ root.resizable(False, False)
 
 
 # Username field
-tk.Label(root, text="Username:").pack(pady=5)
+tk.Label(root, text="Username:").pack(pady=10)
 
 username_entry = tk.Entry(root, width=30)
-username_entry.pack(pady=5)
+username_entry.pack(pady=10)
 
 
 # Password field
